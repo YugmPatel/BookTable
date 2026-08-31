@@ -1,0 +1,393 @@
+/* src/styles/AdminDashboard.css */
+
+/* Main container with sidebar layout */
+.admin-dashboard-container {
+  display: flex;
+  height: 100vh;
+  overflow-x: hidden;
+  background-color: #f9fafb;
+}
+
+/* Main content area */
+.admin-dashboard-content {
+  flex: 1;
+  padding: 20px;
+  background-color: #f9fafb;
+  overflow-y: auto;
+  overflow-x: hidden;
+  box-sizing: border-box;
+  margin-left: 240px; /* Match the width of the manager-navbar */
+  width: calc(100% - 240px);
+}
+
+/* Full-width Hero Section (reusing style from HomePage.css) */
+.hero-section {
+  width: 100%;
+  max-width: 100%;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1470&auto=format&fit=crop');
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: center;
+  padding: 6rem 2rem;
+  border-radius: 8px;
+  margin-bottom: 40px;
+}
+
+.hero-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  color: #f97316; /* Admin orange */
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  color: #f3f4f6;
+}
+
+/* Admin Action Cards */
+.admin-cards {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  flex-wrap: wrap;
+  padding: 40px 20px;
+}
+
+.admin-card {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  width: 300px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  text-align: center;
+}
+
+.admin-card h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.admin-card p {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.admin-card button {
+  background: #f97316;
+  color: white;
+  padding: 10px 18px;
+  font-size: 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.admin-card button:hover {
+  background: #ea580c;
+}
+
+.admin-nav-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 40px;
+  background: white;
+  border-bottom: 1px solid #eee;
+  position: relative;
+}
+
+.admin-nav-top ul {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  margin: 0;
+  padding: 0;
+}
+
+
+/* Left Logo */
+.admin-nav-left .logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #f97316;
+}
+
+/* Center Navigation */
+.admin-nav-center ul {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+  justify-content: center;
+}
+
+.admin-nav-center li {
+  cursor: pointer;
+  font-weight: 500;
+  color: #333;
+  transition: color 0.3s ease;
+}
+
+.admin-nav-center li:hover,
+.admin-nav-center li.active {
+  color: #f97316;
+}
+
+/* Right Placeholder */
+.admin-nav-right {
+  width: 100px; /* Same width as logo area to balance */
+}
+.pending-approvals-section {
+  padding: 40px 20px;
+  background-color: #fff;
+  text-align: center;
+}
+
+.pending-approvals-section h2 {
+  font-size: 1.8rem;
+  margin-bottom: 30px;
+  color: #f97316;
+}
+
+.approval-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+}
+
+.approval-card {
+  background: #f9fafb;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  width: 280px;
+  text-align: left;
+}
+
+.approval-card h3 {
+  margin-bottom: 10px;
+  color: #111827;
+}
+
+.approval-card p {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 8px;
+}
+
+.action-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 12px;
+}
+
+.approve-btn,
+.reject-btn {
+  padding: 6px 12px;
+  font-size: 14px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.approve-btn {
+  background-color: #10b981;
+  color: white;
+}
+
+.reject-btn {
+  background-color: #ef4444;
+  color: white;
+}
+.account-dropdown {
+  position: relative;
+  font-weight: 500;
+  color: #333;
+  cursor: pointer;
+}
+
+.account-label:hover {
+  color: #f97316;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 120%;
+  right: 0;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+  width: 180px;
+  z-index: 10;
+}
+
+.dropdown-menu div {
+  padding: 12px 16px;
+  cursor: pointer;
+  font-size: 14px;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.dropdown-menu div:last-child {
+  border-bottom: none;
+}
+
+.dropdown-menu div:hover {
+  background-color: #f9f9f9;
+}
+
+.signout {
+  color: #dc2626;
+  font-weight: 600;
+}
+
+/* Active Users Section */
+.active-users-section {
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  margin: 0 0 40px;
+  padding: 20px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.active-users-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.active-users-header h2 {
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: #333;
+  margin: 0;
+}
+
+.download-button {
+  background-color: #f5f5f5;
+  color: #333;
+  padding: 6px 15px;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.active-users-chart {
+  position: relative;
+  height: 250px;
+}
+
+.percent-change {
+  position: absolute;
+  top: 0;
+  right: 0;
+  color: #ff4d4f;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.chart-container {
+  height: 100%;
+  position: relative;
+}
+
+.chart-svg {
+  width: 100%;
+  height: 200px;
+}
+
+.chart-line {
+  fill: none;
+  stroke-width: 2;
+  vector-effect: non-scaling-stroke;
+}
+
+.chart-line.dotted {
+  stroke: #a0c4ff;
+  stroke-dasharray: 5, 5;
+}
+
+.chart-line.solid {
+  stroke: #0066ff;
+}
+
+.x-axis {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.month-label {
+  font-size: 12px;
+  color: #999;
+  text-align: center;
+  flex: 1;
+}
+
+
+/* Dropdown menu styles */
+.dropdown-menu div:last-child {
+  border-bottom: none;
+}
+
+.dropdown-menu div:hover {
+  background-color: #f9f9f9;
+}
+
+.signout {
+  color: #dc2626;
+  font-weight: 600;
+}
+
+/* Section header with controls */
+.section-header-with-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.time-range-selector {
+  display: flex;
+  background-color: #f1f5f9;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+}
+
+.time-range-btn {
+  background: none;
+  border: none;
+  padding: 8px 16px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.time-range-btn.active {
+  background-color: #f97316;
+  color: white;
+}
+
+.time-range-btn:hover:not(.active) {
+  background-color: #e2e8f0;
+}

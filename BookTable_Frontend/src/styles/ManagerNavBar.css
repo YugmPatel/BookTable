@@ -1,0 +1,152 @@
+.manager-navbar {
+  width: 240px;
+  height: 100vh;
+  background-color: white;
+  border-right: 1px solid #e0e0e0;
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 100;
+  overflow-y: auto;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+.navbar-header {
+  padding: 16px 20px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.navbar-header h2 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+}
+
+.navbar-sections {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.navbar-section {
+  padding: 16px 20px 8px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.navbar-section h3 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+}
+
+.restaurant-section {
+  margin-top: 16px;
+}
+
+.restaurant-location {
+  font-size: 12px;
+  color: #666;
+  margin: 4px 0 0 0;
+}
+
+.navbar-links {
+  display: flex;
+  flex-direction: column;
+  padding: 8px 0;
+}
+
+.navbar-links a, .nav-item {
+  display: flex;
+  align-items: center;
+  padding: 12px 20px;
+  color: #555;
+  text-decoration: none;
+  font-size: 14px;
+  position: relative;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.navbar-links a:hover, .nav-item:hover {
+  background-color: #f5f5f5;
+}
+
+.navbar-links a:hover, .nav-item.submenu a:hover {
+  background-color: #f3f4f6;
+}
+
+.navbar-links a.active {
+  color: #F97316;
+  background-color: #FFF7ED;
+  font-weight: 500;
+  border-left: 3px solid #F97316;
+}
+
+.nav-icon {
+  margin-right: 12px;
+  font-size: 18px;
+  min-width: 18px;
+}
+
+.dropdown-icon {
+  margin-left: auto;
+  font-size: 16px;
+  transition: transform 0.2s;
+}
+
+.dropdown-icon.rotated {
+  transform: rotate(180deg);
+}
+
+.nav-item-with-submenu {
+  display: flex;
+  flex-direction: column;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+}
+
+.nav-item.expanded {
+  background-color: #FFF7ED;
+  color: #F97316;
+  border-left: 3px solid #F97316;
+}
+
+.submenu {
+  display: flex;
+  flex-direction: column;
+  background-color: #f9f9f9;
+}
+
+.submenu a {
+  padding-left: 50px;
+  font-size: 13px;
+}
+
+/* Add your custom styles below */
+
+.submenu-divider {
+  height: 1px;
+  background-color: #e5e7eb;
+  margin: 8px 16px;
+}
+
+.submenu-item.loading,
+.submenu-item.empty {
+  padding: 12px 16px;
+  color: #9ca3af;
+  font-size: 14px;
+}
+
+/* Adjust main content to make room for the navbar */
+.dashboard-content {
+  margin-left: 240px;
+  padding: 20px;
+  width: calc(100% - 240px);
+}

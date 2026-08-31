@@ -1,0 +1,86 @@
+/* src/styles/AdminAnalyticsDashboard.css */
+
+.analytics-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    font-family: "Poppins", sans-serif;
+  }
+  
+  .analytics-container h2 {
+    font-size: 2rem;
+    color: #f97316;
+    text-align: center;
+    margin-bottom: 30px;
+  }
+  
+  .analytics-grid {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+  }
+  
+  .metric-card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    text-align: center;
+    width: 280px;
+  }
+  
+  .metric-card h3 {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 10px;
+  }
+  
+  .metric-card p {
+    font-size: 24px;
+    font-weight: bold;
+    color: #f97316;
+  }
+  
+  .chart-area {
+    margin-top: 30px;
+    text-align: center;
+  }
+  
+  .chart-area h3 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    color: #333;
+  }
+  
+  .bar-chart {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 20px;
+    height: 150px;
+    padding: 20px;
+    border-top: 1px solid #eee;
+    border-bottom: 1px solid #eee;
+  }
+  
+  .bar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .bar .fill {
+    width: 30px;
+    background-color: #f97316;
+    border-radius: 6px 6px 0 0;
+    transition: height 0.3s ease;
+  }
+  
+  .bar span {
+    font-size: 12px;
+    margin-top: 6px;
+    color: #555;
+  }
+  

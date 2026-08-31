@@ -1,0 +1,204 @@
+.restaurant-map-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.map-view {
+  width: 100%;
+  height: 100%;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.restaurant-marker {
+  position: relative;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  transform: translate(-50%, -100%);
+}
+
+.marker-icon {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  margin: 0 auto;
+  background-color: #FC8019;
+  color: white;
+  border-radius: 50% 50% 50% 0;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+  transform: rotate(-45deg);
+  z-index: 2;
+}
+
+.marker-icon svg {
+  transform: rotate(45deg);
+}
+
+.marker-pulse {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  margin: 0 auto;
+  width: 24px;
+  height: 24px;
+  background-color: rgba(252, 128, 25, 0.4);
+  border-radius: 50% 50% 50% 0;
+  transform: rotate(-45deg);
+  z-index: 1;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    transform: rotate(-45deg) scale(1);
+    opacity: 1;
+  }
+  70% {
+    transform: rotate(-45deg) scale(2);
+    opacity: 0;
+  }
+  100% {
+    transform: rotate(-45deg) scale(1);
+    opacity: 0;
+  }
+}
+
+.map-popup {
+  padding: 5px;
+  max-width: 200px;
+}
+
+.map-popup h3 {
+  margin: 0 0 5px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.map-popup p {
+  margin: 0 0 5px;
+  font-size: 12px;
+  color: #666;
+}
+
+.popup-rating {
+  display: flex;
+  align-items: center;
+  font-size: 12px;
+}
+
+.star {
+  color: #ddd;
+  margin-right: 1px;
+}
+
+.star.full, .star.half {
+  color: #FC8019;
+}
+
+.restaurant-map-info-panel {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 300px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+  z-index: 10;
+}
+
+.close-panel {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: rgba(255, 255, 255, 0.8);
+  border: none;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 1;
+}
+
+.restaurant-preview {
+  padding: 15px;
+}
+
+.restaurant-preview-image {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.restaurant-name {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.restaurant-rating {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.rating-text {
+  margin-left: 5px;
+  font-size: 14px;
+  color: #666;
+}
+
+.restaurant-cuisine {
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.restaurant-map-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.book-table-btn {
+  flex: 1;
+  background-color: #FC8019;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.book-table-btn:hover {
+  background-color: #e06c0c;
+}
+
+.view-details-btn {
+  flex: 1;
+  background-color: white;
+  color: #333;
+  border: 1px solid #ddd;
+  padding: 8px 12px;
+  border-radius: 4px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.view-details-btn:hover {
+  background-color: #f5f5f5;
+}

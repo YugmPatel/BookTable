@@ -1,0 +1,63 @@
+.restaurant-map-section {
+  padding: 60px 0;
+  background-color: #f8f9fa;
+}
+
+.restaurant-map-section h2 {
+  text-align: center;
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.map-description {
+  text-align: center;
+  color: #666;
+  font-size: 1.1rem;
+  margin-bottom: 40px;
+}
+
+.map-container {
+  position: relative;
+  height: 500px;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  margin: 0 auto;
+  max-width: 1200px;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+  .restaurant-map-section {
+    padding: 40px 0;
+  }
+  
+  .restaurant-map-section h2 {
+    font-size: 1.8rem;
+  }
+  
+  .map-description {
+    font-size: 1rem;
+    margin-bottom: 30px;
+  }
+  
+  .map-container {
+    height: 400px;
+  }
+}
+
+@media (max-width: 576px) {
+  .restaurant-map-section {
+    padding: 30px 0;
+  }
+  
+  .restaurant-map-section h2 {
+    font-size: 1.5rem;
+  }
+  
+  .map-container {
+    height: 350px;
+  }
+}

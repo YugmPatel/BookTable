@@ -1,0 +1,262 @@
+/* Center everything */
+.signup-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff;
+}
+
+/* Main content container with split layout */
+.signup-content {
+  display: flex;
+  width: 90%;
+  max-width: 1200px;
+  min-height: 600px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* Left side - Form */
+.signup-left {
+  flex: 1;
+  padding: 40px;
+  background-color: white;
+  overflow-y: auto;
+}
+
+/* Right side - Image */
+.signup-right {
+  flex: 1;
+  background-image: url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1470&auto=format&fit=crop');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.signup-right-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.6));
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 40px;
+  color: white;
+}
+
+.signup-right-overlay h2 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.signup-right-overlay p {
+  font-size: 18px;
+  max-width: 80%;
+}
+
+/* Logo */
+.signup-logo {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #333;
+  text-align: center;
+}
+
+/* Title */
+.signup-title {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Form */
+.signup-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+/* Input Field */
+.signup-input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.signup-input:focus {
+  border-color: #4a90e2;
+}
+
+/* Continue Button */
+.signup-btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  background: #4a90e2;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.signup-btn:hover {
+  background: #3a7bc8;
+}
+
+/* Separator */
+.separator {
+  display: flex;
+  align-items: center;
+  margin: 15px 0;
+  font-size: 14px;
+  color: #666;
+}
+
+.separator::before,
+.separator::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: #ccc;
+  margin: 0 10px;
+}
+
+/* Other Signup Options */
+.signup-option {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+  background: white;
+}
+
+.signup-option:hover {
+  background: #f5f5f5;
+}
+
+.icon {
+  font-size: 20px;
+  margin-right: 8px;
+}
+
+/* Privacy Notice */
+.signup-privacy {
+  font-size: 12px;
+  color: #666;
+  margin-top: 15px;
+}
+
+/* Back to Home */
+.signup-back {
+  margin-top: 20px;
+  color: #4a90e2;
+  text-decoration: none;
+  font-size: 14px;
+  text-align: center;
+  display: block;
+}
+
+.signup-back:hover {
+  text-decoration: underline;
+}
+
+/* Role selection container */
+.role-selection {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.role-card {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.role-card:hover {
+  border-color: #4a90e2;
+  background-color: #f5f9ff;
+}
+
+.role-card.selected {
+  border-color: #4a90e2;
+  background-color: #f5f9ff;
+}
+
+.role-icon {
+  font-size: 24px;
+  margin-right: 15px;
+  color: #4a90e2;
+}
+
+.role-info {
+  text-align: left;
+}
+
+.role-title {
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.role-description {
+  font-size: 12px;
+  color: #666;
+}
+
+/* Error message */
+.error-message {
+  color: #e53935;
+  background-color: #ffebee;
+  padding: 8px 12px;
+  border-radius: 4px;
+  margin-bottom: 15px;
+  font-size: 14px;
+  line-height: 1.4;
+  min-height: auto;
+  height: auto;
+  display: flex;
+  align-items: center;
+}
+
+/* Media queries for responsiveness */
+@media (max-width: 768px) {
+  .signup-content {
+    flex-direction: column;
+    width: 95%;
+  }
+  
+  .signup-right {
+    display: none;
+  }
+  
+  .signup-left {
+    padding: 20px;
+  }
+}

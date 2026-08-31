@@ -1,0 +1,594 @@
+.manager-insights {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f8f9fa;
+}
+
+.insights-content {
+  padding: 24px;
+  width: 100%;
+}
+
+.insights-section {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.section-header h2 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #333;
+  margin: 0;
+}
+
+.time-range-selector {
+  display: flex;
+  gap: 8px;
+}
+
+.time-range-selector button {
+  padding: 6px 12px;
+  border: none;
+  background-color: #f0f0f0;
+  color: #666;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.time-range-selector button.active {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.time-info {
+  font-size: 14px;
+  color: #666;
+}
+
+/* Sales Overview Styles */
+.sales-overview {
+  display: flex;
+  margin-bottom: 24px;
+  gap: 24px;
+}
+
+.sales-metrics {
+  display: flex;
+  gap: 24px;
+  flex: 1;
+}
+
+.metric-card {
+  padding: 16px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  flex: 1;
+}
+
+.metric-card h3 {
+  font-size: 14px;
+  color: #666;
+  margin: 0 0 8px 0;
+  font-weight: 500;
+}
+
+.metric-value {
+  font-size: 28px;
+  font-weight: 600;
+  color: #333;
+}
+
+.trend-up {
+  color: #4CAF50;
+}
+
+.trend-down {
+  color: #f44336;
+}
+
+.top-items {
+  flex: 1;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.top-items h3 {
+  font-size: 14px;
+  color: #666;
+  margin: 0 0 16px 0;
+  font-weight: 500;
+}
+
+.top-items-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.top-items-list li {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.item-quantity {
+  font-weight: 600;
+  color: #333;
+  margin-right: 12px;
+  min-width: 24px;
+  text-align: right;
+}
+
+.item-name {
+  color: #555;
+}
+
+/* Sales Chart Styles */
+.sales-chart-container {
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.chart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.chart-header h3 {
+  font-size: 16px;
+  color: #333;
+  margin: 0;
+  font-weight: 500;
+}
+
+.chart-legend {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  font-size: 12px;
+  color: #666;
+}
+
+.legend-color {
+  width: 12px;
+  height: 12px;
+  border-radius: 2px;
+  margin-right: 6px;
+}
+
+.legend-color.lunch {
+  background-color: #4CAF50;
+}
+
+.legend-color.dinner {
+  background-color: #8BC34A;
+}
+
+.legend-color.other {
+  background-color: #CDDC39;
+}
+
+.legend-color.average {
+  background-color: #9E9E9E;
+}
+
+.sales-chart {
+  height: 300px;
+  margin-top: 16px;
+}
+
+/* Date Tooltip Styles */
+.date-tooltip {
+  background-color: white;
+  border-radius: 4px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  padding: 12px;
+  min-width: 160px;
+}
+
+.tooltip-header {
+  font-weight: 600;
+  font-size: 14px;
+  margin-bottom: 8px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #eee;
+}
+
+.tooltip-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 4px;
+  font-size: 13px;
+}
+
+.tooltip-row.total {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid #eee;
+  font-weight: 600;
+}
+
+.tooltip-label {
+  color: #666;
+}
+
+.tooltip-value {
+  font-weight: 500;
+  color: #333;
+}
+
+/* Restaurant Selector */
+.restaurant-selector {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  padding: 16px;
+}
+
+.restaurant-selector label {
+  font-weight: 600;
+  margin-right: 12px;
+  color: #333;
+}
+
+.restaurant-selector select {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  flex-grow: 1;
+  max-width: 300px;
+  font-size: 14px;
+  margin-right: 12px;
+}
+
+.refresh-button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  background-color: #f0f0f0;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.refresh-button:hover {
+  background-color: #e0e0e0;
+}
+
+/* Loading and Error States */
+.loading-indicator {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+  font-size: 16px;
+  color: #666;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  margin-bottom: 24px;
+}
+
+.error-message {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+  font-size: 16px;
+  color: #d32f2f;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  margin-bottom: 24px;
+}
+
+/* Data Note */
+.data-note {
+  margin-top: 12px;
+  color: #666;
+  font-style: italic;
+}
+
+/* Insights Grid Layout */
+.insights-grid {
+  display: grid;
+  grid-template-columns: 250px 1fr;
+  gap: 24px;
+  margin-bottom: 20px;
+}
+
+.metrics-column {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Family Size Insights */
+.family-size-insights {
+  margin-top: 0;
+  flex-grow: 1;
+}
+
+.family-size-insights h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #333;
+  text-align: center;
+}
+
+.professional-chart {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+}
+
+.chart-legend {
+  display: flex;
+  justify-content: center;
+  margin-top: 15px;
+  flex-wrap: wrap;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  margin: 0 15px;
+}
+
+.color-box {
+  width: 16px;
+  height: 16px;
+  border-radius: 4px;
+  margin-right: 8px;
+}
+
+.family-size-chart {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.chart-column {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.chart-column h4 {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 16px;
+  text-align: center;
+  color: #555;
+  height: 40px;
+  display: flex;
+  align-items: center;
+}
+
+.chart-bars {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  height: 220px;
+  margin-bottom: 8px;
+}
+
+.chart-bar {
+  flex: 1;
+  position: relative;
+  margin: 0 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  background-color: #f5f5f5;
+  border-radius: 8px 8px 0 0;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.chart-bar .bar-fill {
+  width: 100%;
+  border-radius: 8px 8px 0 0;
+  transition: height 0.5s ease;
+}
+
+.chart-bar.lunch .bar-fill {
+  background-color: #2196F3; /* Blue */
+}
+
+.chart-bar.dinner .bar-fill {
+  background-color: #FF5722; /* Orange */
+}
+
+.chart-bar.other .bar-fill {
+  background-color: #9C27B0; /* Purple */
+}
+
+.chart-bar .bar-value {
+  position: absolute;
+  top: -24px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+}
+
+.time-labels {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  margin-top: 8px;
+}
+
+.time-labels span {
+  flex: 1;
+  text-align: center;
+  font-size: 13px;
+  font-weight: 500;
+  color: #555;
+}
+
+.insight-summary {
+  background-color: #f9f9f9;
+  border-left: 4px solid #2196F3;
+  padding: 16px 20px;
+  border-radius: 0 8px 8px 0;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.insight-summary h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 16px;
+  color: #333;
+}
+
+.insight-summary ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.insight-summary li {
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: #555;
+  line-height: 1.5;
+}
+
+/* Trend indicators */
+.trend-up {
+  color: #4CAF50;
+}
+
+.trend-down {
+  color: #d32f2f;
+}
+
+/* Service Quality Section */
+.service-section {
+  margin-top: 24px;
+}
+
+/* Service Quality Styles */
+.service-metrics {
+  display: flex;
+  gap: 24px;
+}
+
+.service-rating {
+  flex: 0 0 200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  padding: 24px;
+}
+
+.rating-value {
+  font-size: 48px;
+  font-weight: 600;
+  color: #333;
+  line-height: 1;
+  margin-bottom: 8px;
+}
+
+.rating-stars {
+  color: #FFC107;
+  font-size: 24px;
+  margin-bottom: 12px;
+}
+
+.rating-count {
+  font-size: 14px;
+  color: #666;
+  text-align: center;
+}
+
+.service-details {
+  flex: 1;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  padding: 24px;
+}
+
+.service-metric {
+  display: flex;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.metric-name {
+  flex: 0 0 150px;
+  font-size: 14px;
+  color: #555;
+}
+
+.metric-bar-container {
+  flex: 1;
+  height: 8px;
+  background-color: #e0e0e0;
+  border-radius: 4px;
+  overflow: hidden;
+  margin: 0 16px;
+}
+
+.metric-bar {
+  height: 100%;
+  background-color: #4CAF50;
+  border-radius: 4px;
+}
+
+.metric-score {
+  flex: 0 0 30px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+  text-align: right;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 1024px) {
+  .sales-overview {
+    flex-direction: column;
+  }
+  
+  .service-metrics {
+    flex-direction: column;
+  }
+  
+  .service-rating {
+    flex: 0 0 auto;
+  }
+}

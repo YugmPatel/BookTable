@@ -1,0 +1,296 @@
+.booking-calendar-container {
+  width: 100%;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+  overflow: hidden;
+}
+
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.restaurant-info h1 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: #343a40;
+}
+
+.calendar-navigation {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nav-button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  border: 1px solid #dee2e6;
+  border-radius: 4px;
+  background-color: #fff;
+  color: #495057;
+  cursor: pointer;
+  font-size: 0.875rem;
+  transition: all 0.2s ease;
+}
+
+.nav-button:hover {
+  background-color: #f1f3f5;
+}
+
+.current-week {
+  font-weight: 500;
+  color: #495057;
+  padding: 8px 12px;
+  border-radius: 4px;
+  background-color: #e9ecef;
+}
+
+.today-button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  background-color: #F97316;
+  color: white;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
+.today-button:hover {
+  background-color: #EA580C;
+}
+
+.calendar-view {
+  padding: 20px;
+  overflow-x: auto;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: 100px repeat(7, 1fr);
+  grid-auto-rows: minmax(45px, auto);
+  gap: 1px;
+  background-color: #e9ecef;
+  border: 1px solid #dee2e6;
+}
+
+.column-header {
+  background-color: #f8f9fa;
+  padding: 10px;
+  text-align: center;
+  font-weight: 500;
+  border-bottom: 2px solid #dee2e6;
+}
+
+.time-column {
+  background-color: #f8f9fa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-right: 1px solid #dee2e6;
+}
+
+.time-header {
+  font-weight: 600;
+  color: #495057;
+}
+
+.day-column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.day-name {
+  font-weight: 600;
+  color: #495057;
+}
+
+.day-date {
+  font-size: 0.875rem;
+  color: #6c757d;
+}
+
+.today {
+  background-color: #FFF7ED !important;
+}
+
+.time-slot {
+  font-size: 0.875rem;
+  color: #495057;
+}
+
+.booking-cell {
+  background-color: white;
+  min-height: 45px;
+  padding: 5px;
+  border-right: 1px solid #dee2e6;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.booking-item {
+  background-color: #F97316;
+  color: white;
+  border-radius: 4px;
+  padding: 8px;
+  margin-bottom: 5px;
+  font-size: 0.8125rem;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.booking-item:hover {
+  transform: scale(1.02);
+}
+
+.booking-title {
+  font-weight: 500;
+  margin-bottom: 4px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.booking-details {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.75rem;
+  opacity: 0.9;
+}
+
+.booking-details span {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* Table-specific colors */
+.table-1 {
+  background-color: #11a683;
+}
+
+.table-2 {
+  background-color: #8e44ad;
+}
+
+.table-3 {
+  background-color: #e74c3c;
+}
+
+.table-4 {
+  background-color: #3498db;
+}
+
+.table-5 {
+  background-color: #f39c12;
+}
+
+.table-6 {
+  background-color: #1abc9c;
+}
+
+.table-7 {
+  background-color: #9b59b6;
+}
+
+.table-8 {
+  background-color: #e67e22;
+}
+
+.table-9 {
+  background-color: #2980b9;
+}
+
+.table-10 {
+  background-color: #27ae60;
+}
+
+/* Status indicators */
+.booking-confirmed {
+  opacity: 1;
+}
+
+.booking-pending {
+  opacity: 0.7;
+}
+
+.booking-canceled {
+  opacity: 0.5;
+  text-decoration: line-through;
+}
+
+.calendar-legend {
+  display: flex;
+  gap: 20px;
+  padding: 12px 20px;
+  border-top: 1px solid #dee2e6;
+  background-color: #f8f9fa;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.875rem;
+  color: #495057;
+}
+
+.legend-color {
+  width: 16px;
+  height: 16px;
+  border-radius: 4px;
+}
+
+.loading-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 300px;
+}
+
+.loading-spinner {
+  width: 40px;
+  height: 40px;
+  border: 3px solid #f3f3f3;
+  border-top: 3px solid #F97316;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-bottom: 12px;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Responsive adjustments */
+@media (max-width: 1200px) {
+  .calendar-grid {
+    min-width: 900px;
+  }
+}
+
+@media (max-width: 768px) {
+  .calendar-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  
+  .calendar-navigation {
+    width: 100%;
+    overflow-x: auto;
+    padding-bottom: 8px;
+  }
+}

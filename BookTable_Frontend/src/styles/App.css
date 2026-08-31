@@ -1,0 +1,27 @@
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Ensure main content takes up available space, pushing footer to bottom */
+main {
+  flex: 1 0 auto;
+}
+
+/* Reset some browser defaults */
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Arial', sans-serif;
+}
+
+/* BookMyTable brand color */
+:root {
+  --primary-color: #FC8019;
+  --primary-dark: #e06c0c;
+  --text-dark: #1a1d28;
+  --text-light: #a6a6a6;
+  --background-dark: #1a1d28;
+  --background-light: #f8f8f8;
+}

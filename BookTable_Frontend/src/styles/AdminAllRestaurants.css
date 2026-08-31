@@ -1,0 +1,59 @@
+/* src/styles/AdminAllRestaurants.css */
+
+.restaurants-admin-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    font-family: "Poppins", sans-serif;
+  }
+  
+  .restaurants-admin-container h2 {
+    font-size: 2rem;
+    color: #f97316;
+    text-align: center;
+    margin-bottom: 30px;
+  }
+  
+  .restaurant-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  
+  .restaurant-table th,
+  .restaurant-table td {
+    padding: 16px;
+    border-bottom: 1px solid #eee;
+    text-align: left;
+    font-size: 14px;
+    color: #333;
+  }
+  
+  .restaurant-table th {
+    background-color: #f97316;
+    color: white;
+    font-weight: 600;
+  }
+  
+  .restaurant-table tr:hover {
+    background-color: #fef3c7;
+  }
+  
+  .delete-btn {
+    background-color: #dc2626;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s ease;
+  }
+  
+  .delete-btn:hover {
+    background-color: #b91c1c;
+  }
+  
